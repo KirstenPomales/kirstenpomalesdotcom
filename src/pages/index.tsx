@@ -22,7 +22,8 @@ const HomePage = ({ latestPosts }: { latestPosts: Post[] }) => {
           <span className="hl mt-[0.14em]">kirsten!</span>
         </h1>
         <h4 className="sticker hero__head">
-          i do ai, decentralized systems, and sometimes lobbying.
+          i do decentralized systems, cypherpunk organizing, and sometimes
+          lobbying.
         </h4>
 
         <div className="hero__grid">
@@ -53,9 +54,44 @@ const HomePage = ({ latestPosts }: { latestPosts: Post[] }) => {
         </div>
       </section>
 
+      {/* /personal stuff */}
+      <Section num="01" labelledBy="personal-title">
+        <SectionHead num="01" id="personal-title" title="/personal stuff" />
+        <div className="grid12 personal">
+          <div className="panel panel--sm panel--mint lift">
+            <Text className="personal__long">
+              My most fundamental belief is that humans are autonomous; that is,
+              they are able to take action to impact their environment and
+              circumstances. Anything can be done by anyone with enough
+              willpower and grit. We make our own reality. When we realize this,
+              we are free.
+            </Text>
+          </div>
+          <div className="panel panel--sm panel--lemon lift">
+            <Text>Dropout and self-taught dev.</Text>
+          </div>
+          <div className="panel panel--sm panel--butter lift">
+            <Text>
+              I&apos;m a{' '}
+              <ExtLink href="https://nakamotoinstitute.org/crypto-anarchist-manifesto/">
+                Cryptoanarchist
+              </ExtLink>
+              . The future is decentralized, democratized, and censorship
+              resistant.
+            </Text>
+          </div>
+          <div className="panel panel--sm lift tilt-r">
+            <Text>Unabashed techno-optimist.</Text>
+          </div>
+          <div className="panel panel--sm panel--tomato lift tilt-l">
+            <Text>Above all, I&apos;m building a tribe.</Text>
+          </div>
+        </div>
+      </Section>
+
       {/* /startups */}
-      <Section num="01" labelledBy="startups-title">
-        <SectionHead num="01" id="startups-title" title="/startups" />
+      <Section num="02" labelledBy="startups-title">
+        <SectionHead num="02" id="startups-title" title="/startups" />
         <div className="grid12 stagger">
           <div className="panel">
             <Text>
@@ -91,8 +127,8 @@ const HomePage = ({ latestPosts }: { latestPosts: Post[] }) => {
       </Section>
 
       {/* /decentralized tech */}
-      <Section num="02" labelledBy="tech-title">
-        <SectionHead num="02" id="tech-title" title="/decentralized tech" />
+      <Section num="03" labelledBy="tech-title">
+        <SectionHead num="03" id="tech-title" title="/decentralized tech" />
         <div className="grid12 stagger">
           <div className="panel panel--sm lift">
             <Text>
@@ -153,10 +189,10 @@ const HomePage = ({ latestPosts }: { latestPosts: Post[] }) => {
       </Section>
 
       {/* /lobbying & government relations */}
-      <Section num="03" labelledBy="lobby-title" dots={false}>
+      <Section num="04" labelledBy="lobby-title" dots={false}>
         <div className="field">
           <SectionHead
-            num="03"
+            num="04"
             id="lobby-title"
             title="/lobbying & government relations"
           />
@@ -185,41 +221,6 @@ const HomePage = ({ latestPosts }: { latestPosts: Post[] }) => {
                 grant funding.
               </Text>
             </div>
-          </div>
-        </div>
-      </Section>
-
-      {/* /personal stuff */}
-      <Section num="04" labelledBy="personal-title">
-        <SectionHead num="04" id="personal-title" title="/personal stuff" />
-        <div className="grid12 personal">
-          <div className="panel panel--sm panel--mint lift">
-            <Text className="personal__long">
-              My most fundamental belief is that humans are autonomous; that is,
-              they are able to take action to impact their environment and
-              circumstances. Anything can be done by anyone with enough
-              willpower and grit. We make our own reality. When we realize this,
-              we are free.
-            </Text>
-          </div>
-          <div className="panel panel--sm panel--lemon lift">
-            <Text>Dropout and self-taught dev.</Text>
-          </div>
-          <div className="panel panel--sm panel--butter lift">
-            <Text>
-              I&apos;m a{' '}
-              <ExtLink href="https://nakamotoinstitute.org/crypto-anarchist-manifesto/">
-                Cryptoanarchist
-              </ExtLink>
-              . The future is decentralized, democratized, and censorship
-              resistant.
-            </Text>
-          </div>
-          <div className="panel panel--sm lift tilt-r">
-            <Text>Unabashed techno-optimist.</Text>
-          </div>
-          <div className="panel panel--sm panel--tomato lift tilt-l">
-            <Text>Above all, I&apos;m building a tribe.</Text>
           </div>
         </div>
       </Section>
